@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="letter_style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>THIS IS FOR MY BEBE ONLY</strong>
+                        <p>I hope you know I would do anything to keep you in my life forever. I could spend forever doing nothing with you, and I’d still be the happiest person alive. Loving you taught me how to love myself, bebe. I’m really grateful for you I really love you.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+
+    <script>
+        const envelope = document.querySelector(".envelope-wrapper");
+        const heart = document.querySelector(".heart");
+        heart.addEventListener("click", ()=>{
+            envelope.classList.toggle("flap")
+        })
+    </script>
+</body>
+</html>
